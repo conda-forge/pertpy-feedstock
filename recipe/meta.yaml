@@ -1,5 +1,5 @@
 {% set name = "pertpy" %}
-{% set version = "1.5.2" %}
+{% set version = "1.6.0" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pertpy-{{ version }}.tar.gz
-  sha256: 88361bb077ad04a67eec1d80dd1a382e8e534f4e756d891d241de85d3c5cba97
+  sha256: 4d644e41aa4d770a2064f9ee75594c4e360ae2329135a92a09b17b18bcb8c728
 
 build:
   noarch: python
